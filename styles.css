@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  line-height: 1.6;
+}
+
+h2, h3 {
+  color: #D32F2F; 
+}
+
+.jumbotron {
+  font-size: 20px;
+  padding: 60px;
+  background-color: #D32F2F; 
+  text-align: center;
+  color: white;
+  border-bottom: 5px solid #FFCC00; 
+}
+
+.jumbotron h1 {
+  color: #FFCC00; 
+  margin-top: 0;
+}
+
+nav {
+  background-color: #222222; 
+  padding: 5px;
+  position: sticky;
+  top: 0;
+  border-bottom: 3px solid #D32F2F; 
+}
+
+nav ul {
+  padding-inline: 4rem;
+  display: flex;
+  gap: 2rem;
+}
+
+nav li {
+  list-style-type: none;
+}
+
+nav a {
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  color: #FFCC00; 
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+  display: flex;
+  gap: 1.5rem;
+}
+
+#content {
+  flex: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-top: 4px solid #D32F2F; 
+}
+
+.featured-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+aside {
+  flex: 1;
+}
+
+.profile header {
+  text-align: center;
+}
+
+.profile img {
+  max-width: 200px;
+}
+
+footer {
+  padding: 20px;
+  color: white;
+  background-color: #222222; 
+  text-align: center;
+  font-weight: bold;
+  border-top: 5px solid #FFCC00; 
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-direction: column;
+  }
+  main aside {
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+    flex-wrap: wrap; 
+  }
+  main aside {
+    align-self: stretch;
+  }
+}
